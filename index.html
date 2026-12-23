@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031619">
+  <meta name="description" content="永世沙漏是免费的 Windows 桌面沙漏。用流沙显示 Codex 对话余量与账号周额度，也可作为桌宠使用。">
+  <meta property="og:title" content="永世沙漏 · Aeonglass">
+  <meta property="og:description" content="时间就是token。在桌面上，一眼看清 Codex 对话余量和周额度。">
+  <meta property="og:image" content="https://hbs666.github.io/Aeonglass/desktop.png">
+  <link rel="canonical" href="https://hbs666.github.io/Aeonglass/">
+  <title>永世沙漏 · Aeonglass | 时间就是token</title>
+  <link rel="icon" href="icon.ico">
+  <link rel="preload" href="valley.png" as="image">
+  <link rel="preload" href="enamel.png" as="image">
+  <style>*{box-sizing:border-box}:root{color-scheme:dark;--cream:#fff3db;--gold:#ffdc85;--sea:#84fbd6;--ink:#031519}body{margin:0;min-width:300px;background:var(--ink);font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--cream);-webkit-font-smoothing:antialiased}a,button{color:inherit;cursor:pointer;font:inherit;text-decoration:none;background:none;border:0;padding:0;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--sea);outline-offset:5px;border-radius:6px}img,svg{display:block}main{width:100%;max-width:2304px;margin:auto;isolation:isolate;container-type:inline-size;position:relative;background:var(--ink) url('valley.png') top center/100% auto no-repeat}main:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 68%,rgba(1,14,18,.14) 83%,var(--ink)),radial-gradient(ellipse 22% 32% at 68% 37%,#001018ab,transparent 100%),linear-gradient(90deg,#01111540 0%,#01131797 33%,transparent 48%)}header{position:relative;z-index:3;width:100%;height:4.75cqw;display:flex;align-items:center;justify-content:space-between;padding:0 3cqw 0 4.42cqw;background:linear-gradient(105deg,#021417fa,#03171a 90%);border-bottom:1px solid #c6a05c}.brand img{width:23.18cqw;height:auto}nav,.git{display:flex;align-items:center}nav{font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;gap:3.47cqw;font-size:1.35cqw;font-weight:500;letter-spacing:.04em;padding-bottom:.38cqw}nav :is(a,button){white-space:nowrap;transition:color .18s}nav :is(a,button):hover,.close:hover{color:var(--sea)}.git{font-family:"Segoe UI",sans-serif;border-left:1px solid #e7cc98;padding-left:2.73cqw;margin-left:-.36cqw;gap:.54cqw;font-weight:650;font-size:1.43cqw}.git span{font-family:"Segoe UI Symbol",sans-serif;color:var(--gold);font-weight:400}.git svg{width:2.03cqw}.hamburger{display:none}.hero{height:43.56cqw;position:relative}.scene{position:absolute;left:46.94%;top:.455cqw;width:45.573cqw;height:37.76cqw;pointer-events:none}.orbits,.scene canvas{position:absolute;display:block;height:100%;top:0}.orbits{left:0;width:100%}.scene canvas{left:4.285714%;width:88.57143%}.stars{filter:drop-shadow(0 0 4px #f9d979aa);animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.55}}.copy{position:absolute;inset:0 auto 0 5.92cqw;width:41cqw}h1{position:absolute;left:-.71cqw;top:4.43cqw;margin:0}h1 img{width:34.64cqw;height:auto;mask-image:linear-gradient(to right,transparent,#000 2%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent);mask-composite:intersect}.intro{position:absolute;top:21.44cqw;left:.08cqw;margin:0;font-size:1.69cqw;line-height:1.56;letter-spacing:.039em;color:#d3dadb;white-space:nowrap}.actions{position:absolute;top:29.69cqw;display:flex;gap:1.245cqw}.cta{height:4.35cqw;border-radius:.8cqw;display:flex;align-items:center;justify-content:center;white-space:nowrap;font-weight:700;transition:transform .2s,box-shadow .2s,filter .2s}.primary{background:linear-gradient(115deg,#76f4d2,#89ffdc 54%,#7ef8d6);box-shadow:inset 0 1px #c1ffee80,0 0 18px #59ffcb09;color:#00161a;width:22.06cqw;font-size:1.803cqw;gap:1.19cqw}.primary svg{width:2.1cqw}.backup{border:.12cqw solid var(--gold);font-size:1.64cqw;letter-spacing:.06em;background:#01111550;width:14.4cqw;gap:.9cqw}.backup svg{width:2.72cqw;color:var(--gold)}.cta:hover{filter:brightness(1.07);transform:translateY(-2px);box-shadow:0 6px 28px #48eabb27}.backup:hover{background:#413a232d;box-shadow:0 6px 23px #d4b7731f}.cta:active{transform:translateY(1px)}.specs{position:absolute;top:35.04cqw;left:.1cqw;color:#cfdadd;font-size:1.25cqw;letter-spacing:.018em;display:flex;align-items:center;gap:0}.specs span+span:before{content:'·';color:#c1bfb4;padding:0 1.36cqw;font-weight:700}.rule{display:flex;align-items:center;justify-content:center;gap:.8cqw;margin:0 4.43%;height:1px}.rule:before,.rule:after{content:"";height:1.5px;flex:1;background:linear-gradient(90deg,#edba510b,#edba51 18%,#ffdf94 60%,#ffe292)}.rule:after{transform:rotate(180deg)}.rule i{display:block;transform:rotate(45deg);width:.79cqw;aspect-ratio:1;border:.14cqw solid var(--gold)}.features{display:grid;margin:0 2.05cqw;grid-template-columns:repeat(4,1fr);height:18.29cqw;padding-top:2.42cqw;align-items:start}.features button{display:flex;flex-direction:column;align-items:center;position:relative;gap:.22cqw}.features button+button:before{content:"";position:absolute;left:0;top:.5cqw;width:1px;height:11.1cqw;background:linear-gradient(#d9b36800,#ebc37899 26%,#ebc37899 74%,#ebc37800)}.features svg{height:4.84cqw;width:6.58cqw;fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:transform .22s,filter .22s}.features .mint{fill:var(--sea);stroke:none}.features .gold{fill:var(--gold);stroke:none}.features strong{color:var(--cream);font:700 2.2cqw/1.42 "STSong","Songti SC",SimSun,serif;letter-spacing:.06em;margin-top:.45cqw;transition:color .25s}.features span{color:#d2dddc;font-size:1.42cqw;letter-spacing:.035em;line-height:1.55;white-space:nowrap}.features button:hover svg,.features button.active svg{filter:drop-shadow(0 0 9px #81ffdb66);transform:translateY(-3px)}.features button:hover strong,.features button.active strong{color:var(--sea)}dialog{box-sizing:border-box;max-height:86dvh;max-width:min(92vw,570px);width:100%;border-radius:22px;padding:clamp(23px,4vw,42px);color:#d8e1e2;background:radial-gradient(ellipse at top right,#103438,transparent 58%),#061b20;border:1px solid #dfbf78;box-shadow:0 20px 100px #0009}dialog::backdrop{background:#010f12bf;backdrop-filter:blur(7px)}.close{position:absolute;right:18px;top:15px;font:30px/1 Arial,sans-serif;color:#faf1dd;padding:4px 9px}.info-brand{color:var(--gold);letter-spacing:.38em;font:14px Georgia,serif}dialog h2{font:700 32px STSong,SimSun,serif;color:var(--cream);margin:10px 0 22px;padding-bottom:18px;border-bottom:1px solid #dfbf784d}dialog h3{color:var(--sea);font-size:19px;margin:20px 0 5px}dialog p,dl{line-height:1.8;margin:.44em 0 1em;font-size:16px}dl{display:grid;grid-template-columns:auto 1fr;column-gap:1em;border-radius:10px;padding:16px 18px;background:#0d3231}dt{color:var(--sea);font-weight:600}dd{margin:0}.note{font-size:14px;color:#afc5ca;margin-bottom:4px}.file,code{overflow-wrap:anywhere;display:block;border-radius:10px;padding:15px}.file{color:#06191d;background:var(--sea);font-weight:bold;text-align:center;margin:22px 0}code{background:#021115;color:#a9c7c9;font:14px/1.65 Consolas,monospace;user-select:all}#notice{position:fixed;left:50%;bottom:4vh;max-width:95vw;transform:translate(-50%,12px);opacity:0;transition:opacity .2s,transform .2s;border-radius:13px;padding:11px 19px;color:var(--sea);background:#061e22f7;border:1px solid #60ceb577;box-shadow:0 6px 30px #001b;pointer-events:none;white-space:nowrap}#notice.on{opacity:1;transform:translate(-50%,0)}@media(max-width:820px){main{background-image:none;overflow:clip}header{height:64px;padding:0 5%}.brand img{width:min(218px,62vw)}.hamburger{display:block;width:41px;padding:6px}.hamburger svg{stroke:var(--gold);stroke-width:1.5;fill:none}nav{position:absolute;right:5%;top:57px;display:none;background:#061b20fa;border:1px solid #c19e5c;border-radius:15px;padding:14px;width:183px;box-shadow:0 10px 38px #0008}nav.open{display:grid;gap:0}nav :is(button,a){font-size:16px;text-align:left;padding:13px 14px}.git{border-left:0;border-top:1px solid #c19e5c70;margin:3px 0;gap:8px}.git svg{width:20px}.hero{height:auto;display:flex;flex-direction:column;padding-bottom:34px}.hero:before{content:"";position:absolute;left:0;top:0;width:100%;height:min(103vw,515px);background:url('valley.png') 89% 37%/auto 155% no-repeat;mask-image:linear-gradient(black 71%,transparent 82%)}.scene{width:min(100vw,500px);height:min(83vw,415px);left:0;top:0;position:relative;margin:auto}.scene canvas{left:7%}.orbits{left:2.5%}.copy{position:relative;inset:auto;margin:0 auto 0;width:min(96%,475px);display:flex;align-items:center;flex-direction:column}.copy>*{position:static}h1{display:flex;justify-content:center}h1 img{width:100%;height:auto}h1{width:min(82cqw,360px);height:auto;mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 96%,transparent);mix-blend-mode:lighten}.intro{font-size:clamp(12px,3.74cqw,18px);letter-spacing:.005em;text-align:center;margin:13px 0 19px}.actions{gap:min(3cqw,14px);width:94%}.cta{height:clamp(42px,12cqw,57px);border-radius:9px;font-size:clamp(14px,4.1cqw,19px);gap:2cqw}.primary{width:60%}.backup{width:40%;border-width:1.2px}.primary svg,.backup svg{width:min(5.9cqw,27px)}.specs{font-size:clamp(11px,3.15cqw,15px);margin-top:11px}.specs span+span:before{padding:0 1.8cqw}.rule{gap:11px}.rule i{width:9px;border-width:1.5px}.features{grid-template-columns:repeat(2,1fr);row-gap:29px;height:auto;margin:0;padding:30px 0 41px}.features button{gap:3px}.features button+button:before{top:5%;height:90%}.features button:nth-child(3):before{display:none}.features strong{font-size:clamp(19px,5.1cqw,27px);margin-top:6px}.features span{font-size:clamp(11px,3.18cqw,16px);max-width:94%;white-space:normal;letter-spacing:0}.features svg{height:45px;width:60px}#notice{font-size:13px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style>
+  
+  
+</head>
+<body>
+  <main id="top">
+    <header>
+      <a href="#top" class="brand" aria-label="永世沙漏 Aeonglass 首页"><img src="brand.png" alt="AEONGLASS" width="356" height="64"></a>
+      <button class="hamburger" aria-controls="nav" aria-expanded="false" aria-label="导航菜单"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav aria-label="主导航" id="nav">
+        <a href="#features">功能介绍</a>
+        <button data-open="guide">使用指南</button>
+        <button data-open="updates">更新日志</button>
+        <a class="git" href="https://github.com/HBS666/Aeonglass" target="_blank" rel="noopener noreferrer" aria-label="访问永世沙漏 GitHub 仓库">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.075.55-.173.55-.385l-.01-1.49C3.78 14.2 3.31 12.76 3.31 12.76c-.36-.92-.89-1.17-.89-1.17-.73-.5.055-.49.055-.49.804.056 1.227.825 1.227.825.714 1.224 1.873.87 2.33.666.071-.517.278-.87.507-1.07-1.78-.202-3.647-.89-3.647-3.958 0-.874.312-1.59.824-2.15-.083-.202-.357-1.016.078-2.12 0 0 .672-.216 2.2.82A7.7 7.7 0 0 1 8 3.845c.68.003 1.365.092 2.004.27 1.527-1.035 2.198-.82 2.198-.82.436 1.103.162 1.917.08 2.12.514.56.823 1.275.823 2.15 0 3.077-1.87 3.754-3.654 3.953.286.248.542.735.542 1.482l-.01 2.2c0 .215.145.463.55.385A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+    <section class="hero" aria-label="永世沙漏下载">
+      <div class="scene">
+        <svg class="orbits" viewBox="0 0 700 580" aria-hidden="true">
+          <defs>
+            <linearGradient id="orbit"><stop stop-color="#fddd92" stop-opacity=".88"/><stop offset=".29" stop-color="#fddd92" stop-opacity=".02"/><stop offset=".66" stop-color="#fddd92" stop-opacity=".02"/><stop offset="1" stop-color="#fddd92" stop-opacity=".95"/></linearGradient>
+            <path id="star" d="M0-14 Q.9-1.4 2-1 L11 0 Q1 1 1 2 L0 14 Q-.8 1.5-2 1 L-11 0 Q-1 .4-1-2Z"/>
+          </defs>
+          <g fill="none" stroke="url(#orbit)" stroke-width=".8">
+            <path d="M200 324 C-4 263 -26 65 296 55 C492 51 716 256 663 353 Q595 474 403 492"/>
+            <path d="M426 171 Q689 253 669 335"/>
+          </g>
+          <g fill="#ffefb7" class="stars">
+            <use href="#star" transform="translate(53 146) scale(.82)"/>
+            <use href="#star" transform="translate(199 65) scale(.83)"/>
+            <use href="#star" transform="translate(621 403) scale(1.32)"/>
+          </g>
+        </svg>
+        <canvas id="dial" width="1240" height="1160" role="img" aria-label="永世沙漏的双环与流沙动画，沙量为演示值"></canvas>
+      </div>
+      <div class="copy">
+        <h1><img src="wordmark.png" alt="永世沙漏，时间就是token" width="532" height="246"></h1>
+        <p class="intro">看一眼流沙，就知道 Codex 对话还剩多少余量。<br>双击沙漏，也能查看账号周额度。</p>
+        <div class="actions">
+          <a class="cta primary" href="https://github.com/HBS666/Aeonglass/releases/download/v1.8.3/Aeonglass-v1.8.3-win-x64.zip">
+            <svg viewBox="0 0 32 30" fill="currentColor" aria-hidden="true"><path d="M0 4Q0 1 3 1H14V14H0ZM17 1H28Q31 1 31 4V14H17ZM0 17H14V29H3Q0 29 0 26ZM17 17H31V26Q31 29 28 29H17Z"/></svg>
+            下载 Windows 版
+          </a>
+          <button class="cta backup" data-open="backup">
+            <svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 29H9A8 8 0 0 1 9 13A13 13 0 0 1 35 13A8.1 8.1 0 0 1 34 29H31M21.5 17V34M15 27L21.5 34L28 27"/></svg>
+            备用下载
+          </button>
+        </div>
+        <div class="specs"><span>v1.8.3</span><span>1.64 MB</span><span>Windows 10 / 11 x64</span><span>免安装</span></div>
+      </div>
+    </section>
+    <section id="features" aria-label="功能介绍">
+      <div class="rule"><i></i></div>
+      <div class="features">
+        <button data-demo="level" aria-label="流沙读数，点击切换演示余量">
+          <svg viewBox="0 0 100 72"><path d="M25 5H75M25 65H75M29 5C28 23 47 28 47 35S29 48 29 65M71 5C72 23 53 28 53 35S71 48 71 65"/><path class="mint" d="M37 19L63 19L50 30ZM35 60L50 49L65 60Z"/><path d="M50 38v5" stroke-width="1.7" stroke="#84ffde" stroke-dasharray="1 4"/></svg>
+          <strong>流沙读数</strong><span>上半瓶显示剩余用量</span>
+        </button>
+        <button data-demo="speed" aria-label="金环变速，点击模拟用量增加">
+          <svg viewBox="0 0 100 72"><path stroke-width="1.8" d="M21 50 Q-10 44 21 21 C47 1 85 -2 86 16 Q86 22 78 28 M79 19 Q109 12 92 36 C64 71 11 75 19 55 L24 50"/><circle class="gold" cx="23" cy="63" r="4.6"/><circle class="gold" cx="78" cy="9" r="4.6"/><path class="mint" d="M50 20Q52 32 62 35Q52 38 50 50Q47 38 38 35Q47 32 50 20Z"/></svg>
+          <strong>金环变速</strong><span>消耗越快，金环转得越快</span>
+        </button>
+        <button data-demo="flip" aria-label="沙漏翻转，点击模拟对话压缩">
+          <svg viewBox="0 0 100 72"><path d="M20 22A34 34 0 0 1 78 19M80 50A34 34 0 0 1 22 53"/><path class="mint" d="M84 11L81 31L64 24ZM16 61L19 41L36 48Z"/></svg>
+          <strong>沙漏翻转</strong><span>对话压缩时自动翻转</span>
+        </button>
+        <button data-demo="pet" aria-label="静候时光，点击体验桌宠模式">
+          <svg viewBox="0 0 100 72"><path d="M49 4A32 32 0 1 0 77 61A39 39 0 0 1 49 4Z"/><path class="mint" d="M71 0Q72 13 84 14Q72 15 71 27Q70 15 59 14Q70 13 71 0Z"/><path class="gold" d="M87 27Q88 35 95 35Q88 36 87 44Q86 36 80 35Q86 35 87 27Z"/></svg>
+          <strong>静候时光</strong><span>没开 Codex 时，沙漏就是桌宠</span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <dialog id="info" aria-labelledby="dialog-title">
+    <button class="close" aria-label="关闭">×</button>
+    <div class="info-brand">AEONGLASS</div>
+    <h2 id="dialog-title"></h2>
+    <div class="content"></div>
+  </dialog>
+  <template id="guide">
+    <h3>时间就是token</h3>
+    <p>在 Windows 10 / 11 x64 上完整解压下载的 ZIP，双击 <b>Aeonglass.exe</b>。运行需要 .NET Framework 4.8，无需管理员权限。</p>
+    <p>打开有用量记录的 Codex 本机对话。上半瓶显示所选读数的余量，下半瓶显示已用量。</p>
+    <dl><dt>悬停 / 单击</dt><dd>查看或固定用量详情</dd><dt>双击</dt><dd>切换对话余量和周额度</dd><dt>拖动 / 滚轮</dt><dd>移动沙漏或缩放</dd><dt>右键</dt><dd>调整转速、动画和开机自启动</dd></dl>
+    <p>没有可用读数时，沙漏会变成桌宠。这时沙量不代表实际容量。</p>
+    <p class="note">本页使用演示数据。点击页面下方的四个图标，可以试试不同的效果。</p>
+  </template>
+  <template id="updates">
+    <h3>v1.8.3</h3><p>清理右上角金环外的碎屑，更新桌面图标。</p>
+    <h3>v1.8.2</h3><p>清理左下角的碎屑，保留双环原有的缺口和金属反光。</p>
+    <h3>v1.8.1</h3><p>更新「时间就是token」使用引导和「静候时光」桌宠提示。</p>
+    <h3>v1.8.0</h3><p>增加使用引导、桌宠模式、动态反光、对话压缩翻转和开机自启动开关。</p>
+  </template>
+  <template id="dist">
+    <p>如果 GitHub Releases 下载较慢，可以直接从本站下载相同的 Windows 便携包。</p>
+    <a class="file" href="Aeonglass-v1.8.3-win-x64.zip" download>↓　Aeonglass-v1.8.3-win-x64.zip</a>
+    <p class="note">此版本未进行数字签名。请核对文件来源及 SHA-256 校验值。</p>
+    <code>0a9657a29e401f24f38c867840a99d7160aef79b8b78869e28ba93b03bdfef35</code>
+  </template>
+  <div id="notice" role="status" aria-live="polite"></div>
+<script>
+(() => {
+'use strict';
+const D = Math.PI/180, TAU=Math.PI*2, {sin,cos,abs,sqrt,hypot,min,max,atan2}=Math;
+const sat=x=>min(1,max(0,x)), ease=x=>sat(x)**2*(3-2*sat(x));
+const CX=232,CY=288;
+const outer = [
+'M116 105 Q184 57 276 72 C360 85 421 155 443 223 L439 229 L410 237 C385 157 334 116 270 103 Q192 89 138 129 Q132 114 116 105Z',
+'M92 119 L109 106 Q129 117 134 132 L118 146 L93 125Z',
+'M85 130 L106 154 Q33 238 58 345 L52 348 L22 341 L18 338 Q-6 217 85 130Z',
+'M25 362 L28 359 L62 362 C105 459 215 498 310 457 C388 421 428 336 411 249 L416 245 L446 245 C461 339 432 397 390 442 C337 499 257 526 177 503 C105 483 52 437 25 362Z'
+];
+const inner = [
+'M75 217 C109 103 247 71 332 161 L321 174 L302 190 C226 106 112 129 101 234 L94 233 Z',
+'M70 233 L77 234 L110 253 C94 371 217 506 318 412 L342 434 C231 535 22 422 70 233Z',
+'M309 198 L321 183 L347 171 C408 230 418 335 356 422 L348 420 L326 407 C364 352 358 254 309 198Z'
+];
+const upperWall='M215 290 C190 283 126 288 106 235 C91 181 146 144 192 141 C237 138 265 162 275 182 C289 218 240 263 240 282 Q239 290 250 292';
+const lowerWall='C296 297 343 305 346 349 C347 389 301 441 249 444 C195 449 168 419 182 372 C194 327 237 297 215 290Z';
+const top=upperWall+' L232 299 L219 299Z';
+const bottom='M215 290 Q235 284 250 292 '+lowerWall;
+const bottle=new Path2D(upperWall+' '+lowerWall);
+const jewel=new Path2D('M224 49 C222 4 284 5 285 51 L280 66 Q279 78 251 75 Q224 73 224 49 Z');
+const canvas=document.getElementById('dial'), ctx=canvas.getContext('2d');
+const atlas=new Image();
+const linear=(x,y,u,v,colors)=>{
+const brush=ctx.createLinearGradient(x,y,u,v);
+colors.forEach((color,i)=>brush.addColorStop(i/(colors.length-1),color));
+return brush;
+};
+function light(x,y,rx,ry,rgb,alpha){
+ctx.save();ctx.translate(x,y);ctx.scale(rx,ry);
+const brush=ctx.createRadialGradient(0,0,0,0,0,1);
+brush.addColorStop(0,'rgba('+rgb+','+alpha+')');brush.addColorStop(1,'rgba('+rgb+',0)');
+ctx.fillStyle=brush;ctx.fillRect(-1,-1,2,2);ctx.restore();
+}
+function stroke(path,color,width){
+ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke(path);
+}
+function outline(d,axis,squeeze) {
+const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+path.setAttribute('d',d);
+const length=path.getTotalLength(), n=Math.ceil(length/1.7), points=[];
+let area=0;
+for(let i=0;i<=n;i++){
+const v=path.getPointAtLength(i*length/n),x=v.x-CX,y=v.y-CY;
+const a=x*cos(axis)+y*sin(axis), b=(y*cos(axis)-x*sin(axis))/squeeze;
+points.push([a,b]);
+if(i) area+=points[i-1][0]*b-points[i-1][1]*a;
+}
+return area<0 ? points.reverse():points;
+}
+function edgeChains(points,k){
+const below=!!(k&1), positive=!!(k&2), segments=[];
+let chain;
+for(let i=1;i<points.length;i++){
+let a=points[i-1],b=points[i];
+if((a[0]>b[0])!==positive)continue;
+const ka=(a[1]>=0)===below,kb=(b[1]>=0)===below;
+if(!ka && !kb)continue;
+if(ka!==kb){
+const split=[a[0]-a[1]*(b[0]-a[0])/(b[1]-a[1]),0];
+if(ka)b=split;else a=split;
+}
+if(!chain||chain[chain.length-1]!==a){chain=[a];segments.push(chain)}
+chain.push(b);
+}
+return segments;
+}
+class Hoop {
+constructor(crown,paths){
+this.crown=crown;
+this.axis=(crown?-32:58)*D;
+this.squeeze=crown?1:cos(33*D);
+const local=new DOMMatrix().scale(1,1/this.squeeze).rotate(-this.axis/D).translate(-CX,-CY);
+this.mask=new Path2D();
+this.mask.addPath(new Path2D(paths.join(' ')),local);
+const contours=paths.map(path=>outline(path,this.axis,this.squeeze));
+this.edges=[0,1,2,3].map(k=>contours.flatMap(q=>edgeChains(q,k)));
+const surface=document.createElement('canvas');
+surface.width=surface.height=1088;
+const c=surface.getContext('2d');
+c.scale(2,2);c.translate(272,272);c.clip(this.mask);
+c.transform(local.a,local.b,local.c,local.d,local.e,local.f);
+c.drawImage(atlas,0,0);
+this.face=surface;
+}
+edge(index,cs,depth,offset,g){
+const skin=new Path2D(),line=new Path2D();
+for(const arc of this.edges[index]){
+const y=arc[0][1]*cs;
+skin.moveTo(arc[0][0],y-depth-.35);
+line.moveTo(arc[0][0],y+offset*.82);
+for(let i=1;i<arc.length;i++){
+const x=arc[i][0],h=arc[i][1]*cs;
+skin.lineTo(x,h-depth-.35);line.lineTo(x,h+offset*.82);
+}
+for(let i=arc.length-1;i>=0;i--)skin.lineTo(arc[i][0],arc[i][1]*cs+depth+.35);
+skin.closePath();
+}
+ctx.save();
+ctx.fillStyle=linear(-210,0,210,22,this.crown?
+['#75501e','#c3953d','#a47527','#765120','#c79a43','#986e29','#dbb453']:
+['#422c17','#805e2d','#563e1e','#966e30','#513617','#765329','#523818']);
+ctx.fill(skin);ctx.clip(skin);
+light(g,0,47,400,this.crown?'255,242,168':'255,205,109',.59);
+light(g+8,0,10,355,'255,250,205',.49);
+light(-g*.8,0,61,330,'85,221,194',.34);
+ctx.restore();
+stroke(line,this.crown?'#f7d77bcc':'#ca9f50be',1.7);
+}
+draw(p,near,t,glow,pulse){
+const large=this.crown;
+const tilt=large?p:-(33*D+p+.39*sin(p)**2);
+const yaw=this.axis+(large?14:-10)*D*sin(p);
+const sn=sin(tilt),cs=cos(tilt),src=-131*D-yaw;
+const hx=cos(src),hy=sin(src)*cs+.92*sn;
+const spec=atan2(hy,hx),energy=min(1,hypot(hx,hy))*(large ? .93 : .74);
+const glint=(large?191:163)*sin(tilt+.45*src);
+const below=(sn>=0)===near;
+const depth=(large?11:9.5)*abs(sn), face=-(large?11:9.5)*sn*(cs<0?-1:1);
+ctx.save();ctx.translate(CX,CY);ctx.rotate(yaw);
+if(depth>.4)this.edge((below?1:0)+(near===below?2:0),cs,depth,face,glint);
+if(abs(cs)>.012){
+ctx.save();ctx.translate(0,face);ctx.scale(1,cs);
+ctx.drawImage(this.face,0,below?543:0,1088,545,-272,below?-.5:-272,544,272.5);
+ctx.beginPath();ctx.rect(-272,below?0:-272,544,272);ctx.clip();ctx.clip(this.mask);
+ctx.rotate(spec);
+const r=large?207:174;
+ctx.globalAlpha=energy*(.24+.76*abs(sn));
+light(r,0,60,118,'255,231,130',.66);
+light(r-2,0,32,32,'255,252,218',.86);
+light(r-8,-2,8,56,'255,252,210',.94);
+light(-r,0,42,97,'99,214,191',.55);
+light(-r,-38,28,24,'255,229,141',.55);
+ctx.restore();
+}
+if(large&&!below)drawGem(cs,t,glow,pulse);
+ctx.restore();
+}
+}
+function drawGem(cs,t,glow,pulse){
+const a=(-85.8+32)*D,x=cos(a),y=cs*sin(a);
+const breath=.5+.5*cos(2*t),power=min(1,.065+.06*breath+.87*glow+.2*pulse);
+ctx.save();
+ctx.translate(243*x,243*y);ctx.rotate(atan2(y,x)+Math.PI/2);
+const halo=34+power*26;
+light(0,10*power,halo,halo,'104,255,226',power);
+ctx.translate(-250,-45);ctx.clip(jewel);ctx.drawImage(atlas,0,0);
+light(254,43,28,24,'242,255,255',power*.84);
+light(254,43,10+9*power,10+9*power,'255,255,255',power*.68);
+light(254,43,8+3*breath,8+3*breath,'255,255,255',.71);
+ctx.restore();
+}
+class Chamber {
+constructor(path,x0,y0,x1,y1){
+this.path=new Path2D(path);this.points=[];this.bins=new Int32Array(1200);
+for(let y=y0;y<y1;y+=2)for(let x=x0;x<x1;x+=2){
+if(ctx.isPointInPath(this.path,x,y))this.points.push(x-229,y-292);
+}
+this.points=Float32Array.from(this.points);
+}
+level(amount,angle){
+const key=[amount,angle].join(':');
+if(this.key===key)return this.value;
+const a=sin(angle)+.24*cos(angle),b=cos(angle)-.24*sin(angle);
+this.bins.fill(0);
+for(let i=0;i<this.points.length;i+=2)this.bins[Math.round(600+2*(a*this.points[i]+b*this.points[i+1]))]++;
+let n=Math.ceil(this.points.length*amount/2),i=1199;
+while(i>0&&(n-=this.bins[i])>0)i--;
+this.key=key;return this.value=(i-600)/2;
+}
+fill(y,angle,t,isTop){
+ctx.save();ctx.clip(this.path);
+ctx.translate(229,292);ctx.rotate(-angle);
+ctx.translate(0,y);ctx.transform(1,-.24,0,1,0,0);
+const x0=isTop?-41:36;
+ctx.fillStyle=linear(x0-87,0,x0+87,12,['#bcfff5','#8bf9db','#63e5bc','#53d9b7','#93ffe1']);
+ctx.fillRect(-232,0,464,460);
+const w=104;
+ctx.fillStyle=linear(x0-w,0,x0+w,2,['#c6fffd','#abfff0','#8dffe0','#b2fff4']);
+ctx.beginPath();ctx.moveTo(x0-w,0);ctx.lineTo(x0+w,0);
+ctx.bezierCurveTo(x0+45,14,x0-36,17,x0-w,0);ctx.fill();
+ctx.fillStyle='#d7fffd';ctx.fillRect(-220,0,440,.94);
+light(x0+32*sin(.8*t+(isTop?0:2)),6,32,6,'237,255,250',.32);
+light(x0-66,20,43,90,'213,255,255',.36);
+light(x0+40,70,73,75,'0,149,117',.26);
+light(x0+7,83,82,22,'195,255,225',.48);
+ctx.restore();
+}
+}
+function stream(t,yEnd,level){
+const end=yEnd+32;
+if(end<1||level<=0||level>=1)return;
+ctx.save();ctx.clip(bottle);ctx.translate(229,292);
+ctx.beginPath();
+const strength=min(1,min(level,1-level)*25);
+for(let side=1;side>=-1;side-=2)for(let k=0;k<=50;k++){
+const y=end*(side===1?k/50:1-k/50);
+const v=y*.11-t*2.3,w=min(1,y/25);
+const x=y*.27+w*(10*sin(v-1.5)+4*sin(2*v+.8));
+const spread=sat((y-(end-48))/23);
+const half=(4+w*(10+2.6*sin(1.8*v))+19*spread)*strength;
+ctx.lineTo(x+side*half,y);
+}
+ctx.closePath();ctx.fillStyle=linear(0,0,27,end,['#85f6d4','#5bd8b5','#74e5bf']);ctx.fill();
+light(-1,-3,16,22,'109,228,189',.81);
+ctx.restore();
+}
+let big,small,high,low;
+function vessel(t,level,angle=0){
+const hi=high.level(level,angle),lo=low.level(1-level,angle);
+ctx.save();ctx.translate(229,292);ctx.rotate(angle);ctx.translate(-229,-292);
+ctx.fillStyle=linear(118,211,354,321,['#103637','#0b2226','#071b20','#0f292a','#1d4d46']);
+ctx.fill(bottle);
+ctx.save();ctx.clip(bottle);
+light(250,187,47,74,'80,211,186',.27);
+light(134,185,47,89,'24,106,102',.24);
+light(324,358,75,68,'84,161,147',.23);
+ctx.restore();
+high.fill(hi,angle,t,true);
+if(!angle)stream(t,lo,level);
+low.fill(lo,angle,t,false);
+ctx.save();ctx.clip(bottle);
+ctx.fillStyle=linear(0,144,16,440,['#92f8e433','#efffff75','#8df4e233','#a6ffe580']);
+ctx.fill(new Path2D('M121 209 Q123 170 162 155 Q141 173 130 211 Q126 205 121 209Z M125 215 Q132 221 138 244 L133 245 Q119 225 125 215 Z M192 401 Q184 376 204 346 L208 349 Q198 363 199 404Z M206 345 Q206 332 221 308 L219 324 L210 345Z M298 312 Q331 319 338 345 L332 345 Q322 322 298 312Z'));
+ctx.lineJoin='round';
+stroke(bottle,'#74eacc23',13);stroke(bottle,'#8cffdd42',7);stroke(bottle,'#d3fff795',3);
+ctx.restore();
+stroke(bottle,'#a0fce9',1.15);
+stroke(new Path2D('M107 235 Q134 280 186 282 M102 225 C99 186 132 156 168 146 M184 395 C191 445 272 466 320 405 M275 190 Q280 212 250 260 M287 299 Q333 308 342 335'),'#d2fff0c9',1.55);
+ctx.restore();
+}
+function speedTarget(rate){
+const n=rate<=50?4+rate*.06:rate<=120?7+(rate-50)*7.4/70:rate<=300?14.4+(rate-120)*15.6/180:rate*.1;
+return min(360,3*n);
+}
+function brightness(speed){
+const adjusted=speed>90?90+30*(speed-90)/270:speed;
+return sqrt(sat((adjusted-6)/114));
+}
+const state={phase:0,time:0,speed:12,from:.51,to:.51,level:.51,at:-5,flip:-5,boost:-5,pet:false};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let active=true,last=0,frame,allowMotion=0;
+const visible=new IntersectionObserver(([entry])=>{active=entry.isIntersecting;resume()});
+function advance(dt){
+const s=state;
+s.time+=dt;
+const target=speedTarget(s.time<s.boost?255:0);
+const tau=target>s.speed?1.15:4.4,weight=1-Math.exp(-dt/tau);
+s.phase=(s.phase+target*dt+(s.speed-target)*tau*weight)%360;
+s.speed+=(target-s.speed)*weight;
+s.level=s.pet ? .48+.025*sin(s.time*.49) : s.from+(s.to-s.from)*ease((s.time-s.at)/.65);
+}
+function paint(){
+const {time:t,phase,speed,level,flip,from,to}=state;
+const p=phase*D,glow=brightness(speed),u=(t-flip)/1.36;
+const turning=u>=0&&u<1,pulse=turning?sin(Math.PI*u):0;
+ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);
+ctx.scale(canvas.width/620,canvas.height/580);
+ctx.translate(310-CX,307-CY+3.2*sin(t*1.7));
+big.draw(p,false,t,glow,pulse);small.draw(p,false,t,glow,pulse);
+if(turning){
+light(229,292,232,232,'80,252,221',.38*pulse);
+const angle=180*ease(u/.81)-3.4*sin(Math.PI*sat(u/.13))+4.5*sin(Math.PI*sat((u-.81)/.19));
+vessel(t,from+(1-to-from)*ease((u-.18)/.73),angle*D);
+if(u>.87){ctx.save();ctx.globalAlpha=ease((u-.87)/.13);vessel(t,to);ctx.restore()}
+}else vessel(t,level);
+small.draw(p,true,t,glow,pulse);big.draw(p,true,t,glow,pulse);
+}
+function tick(now){
+if(!active||document.hidden||!big)return;
+const manual=now<allowMotion;
+if(reduce.matches&&!manual)return;
+const dt=last?(now-last)/1000:0;
+if(!last||dt>=.015){
+if(dt>0&&dt<=2)advance(min(.15,dt));
+last=now;paint();
+}
+frame=requestAnimationFrame(tick);
+}
+function resume(){
+cancelAnimationFrame(frame);last=0;
+if(active&&!document.hidden&&big){paint();frame=requestAnimationFrame(tick)}
+}
+function demo(key){
+const s=state;
+s.from=s.level;s.at=s.time;s.flip=-5;s.boost=-5;s.pet=key==='pet';
+if(key==='flip'){
+s.flip=s.time;s.to=.89;
+}else if(key==='speed'){s.boost=s.time+5;s.to=.51}
+else if(key==='level')s.to=s.to>.5?.25:.76;
+else s.to=.48;
+allowMotion=performance.now()+9000;
+if(reduce.matches)resume();
+return key==='level'?'演示余量　'+Math.round(s.to*100)+'%':
+{flip:'模拟对话压缩，余量恢复至 89%',speed:'模拟用量增加，金环加速',pet:'即使没有 AI，流沙也照常落下。'}[key];
+}
+atlas.onload=()=>{
+big=new Hoop(true,outer);small=new Hoop(false,inner);
+high=new Chamber(top,96,138,287,304);low=new Chamber(bottom,168,287,350,448);
+visible.observe(canvas);resume();
+canvas.dataset.ready='true';
+};
+atlas.src='enamel.png';
+document.addEventListener('visibilitychange',resume);
+reduce.addEventListener('change',resume);
+window.aeonglass={demo};
+})();
+(() => {
+const $=s=>document.querySelector(s);
+const dialog=$('#info'), menu=$('#nav'), hamburger=$('.hamburger');
+let messageTimer;
+function setMenu(on){
+menu.classList.toggle('open',on);hamburger.setAttribute('aria-expanded',String(on));
+}
+function notify(message){
+clearTimeout(messageTimer);
+$('#notice').textContent=message;
+$('#notice').classList.add('on');
+messageTimer=setTimeout(()=>$('#notice').classList.remove('on'),2600);
+}
+hamburger.onclick=()=>setMenu(!menu.classList.contains('open'));
+document.addEventListener('click',e=>{if(!hamburger.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+document.querySelectorAll('[data-open]').forEach(button=>{
+button.onclick=()=>{
+const key=button.dataset.open;
+$('#dialog-title').textContent={guide:'使用指南',updates:'更新日志',backup:'备用下载'}[key];
+const template=$('#'+(key==='guide'||key==='updates'?key:'dist'));
+dialog.querySelector('.content').replaceChildren(template.content.cloneNode(true));
+dialog.showModal();dialog.scrollTop=0;
+};
+});
+$('.close').onclick=()=>dialog.close();
+dialog.onclick=e=>{
+const r=dialog.getBoundingClientRect();
+if(e.target===dialog && (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dialog.close();
+};
+let featureTimer;
+document.querySelectorAll('[data-demo]').forEach(button=>{
+button.onclick=()=>{
+const rect=$('.scene').getBoundingClientRect();
+if(rect.top<0||rect.bottom>innerHeight){
+$('.scene').scrollIntoView({block:'center',behavior:'instant'});
+}
+clearTimeout(featureTimer);
+document.querySelector('.features .active')?.classList.remove('active');
+button.classList.add('active');
+featureTimer=setTimeout(()=>button.classList.remove('active'),2600);
+notify(window.aeonglass.demo(button.dataset.demo));
+};
+});
+})();
+</script>
+</body>
+</html>
