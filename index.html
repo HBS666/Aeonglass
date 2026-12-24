@@ -53,7 +53,7 @@
       </div>
       <div class="copy">
         <h1><img src="wordmark.png" alt="永世沙漏，时间就是token" width="532" height="246"></h1>
-        <p class="intro">看一眼流沙，就知道 Codex 对话还剩多少余量。<br>双击沙漏，也能查看账号周额度。</p>
+        <p class="intro">看一眼流沙，就知道 Codex 周额度还剩多少。<br>双击桌面沙漏，切换到对话余量。</p>
         <div class="actions">
           <a class="cta primary" href="https://github.com/HBS666/Aeonglass/releases/download/v1.8.3/Aeonglass-v1.8.3-win-x64.zip">
             <svg viewBox="0 0 32 30" fill="currentColor" aria-hidden="true"><path d="M0 4Q0 1 3 1H14V14H0ZM17 1H28Q31 1 31 4V14H17ZM0 17H14V29H3Q0 29 0 26ZM17 17H31V26Q31 29 28 29H17Z"/></svg>
@@ -72,7 +72,7 @@
       <div class="features">
         <button data-demo="level" aria-label="流沙读数，点击切换演示余量">
           <svg viewBox="0 0 100 72"><path d="M25 5H75M25 65H75M29 5C28 23 47 28 47 35S29 48 29 65M71 5C72 23 53 28 53 35S71 48 71 65"/><path class="mint" d="M37 19L63 19L50 30ZM35 60L50 49L65 60Z"/><path d="M50 38v5" stroke-width="1.7" stroke="#84ffde" stroke-dasharray="1 4"/></svg>
-          <strong>流沙读数</strong><span>上半瓶显示剩余用量</span>
+          <strong>流沙读数</strong><span>上半瓶显示剩余比例</span>
         </button>
         <button data-demo="speed" aria-label="金环变速，点击模拟用量增加">
           <svg viewBox="0 0 100 72"><path stroke-width="1.8" d="M21 50 Q-10 44 21 21 C47 1 85 -2 86 16 Q86 22 78 28 M79 19 Q109 12 92 36 C64 71 11 75 19 55 L24 50"/><circle class="gold" cx="23" cy="63" r="4.6"/><circle class="gold" cx="78" cy="9" r="4.6"/><path class="mint" d="M50 20Q52 32 62 35Q52 38 50 50Q47 38 38 35Q47 32 50 20Z"/></svg>
@@ -80,7 +80,7 @@
         </button>
         <button data-demo="flip" aria-label="沙漏翻转，点击模拟对话压缩">
           <svg viewBox="0 0 100 72"><path d="M20 22A34 34 0 0 1 78 19M80 50A34 34 0 0 1 22 53"/><path class="mint" d="M84 11L81 31L64 24ZM16 61L19 41L36 48Z"/></svg>
-          <strong>沙漏翻转</strong><span>对话压缩时自动翻转</span>
+          <strong>沙漏翻转</strong><span>点击预览压缩后的翻转</span>
         </button>
         <button data-demo="pet" aria-label="静候时光，点击体验桌宠模式">
           <svg viewBox="0 0 100 72"><path d="M49 4A32 32 0 1 0 77 61A39 39 0 0 1 49 4Z"/><path class="mint" d="M71 0Q72 13 84 14Q72 15 71 27Q70 15 59 14Q70 13 71 0Z"/><path class="gold" d="M87 27Q88 35 95 35Q88 36 87 44Q86 36 80 35Q86 35 87 27Z"/></svg>
@@ -98,9 +98,11 @@
   <template id="guide">
     <h3>时间就是token</h3>
     <p>在 Windows 10 / 11 x64 上完整解压下载的 ZIP，双击 <b>Aeonglass.exe</b>。运行需要 .NET Framework 4.8，无需管理员权限。</p>
-    <p>打开有用量记录的 Codex 本机对话。上半瓶显示所选读数的余量，下半瓶显示已用量。</p>
-    <dl><dt>悬停 / 单击</dt><dd>查看或固定用量详情</dd><dt>双击</dt><dd>切换对话余量和周额度</dd><dt>拖动 / 滚轮</dt><dd>移动沙漏或缩放</dd><dt>右键</dt><dd>调整转速、动画和开机自启动</dd></dl>
-    <p>没有可用读数时，沙漏会变成桌宠。这时沙量不代表实际容量。</p>
+    <p>在 Codex 桌面端打开有用量记录的本机对话。沙漏默认显示账号周额度，上半瓶是剩余比例，下半瓶是已用比例。</p>
+    <dl><dt>悬停</dt><dd>查看用量详情和更新时间</dd><dt>单击</dt><dd>固定或收起详情卡片</dd><dt>双击</dt><dd>切换对话余量和周额度</dd><dt>拖动 / 滚轮</dt><dd>移动沙漏 / 调整大小</dd><dt>右键</dt><dd>打开设置，调整金环转速、动画、置顶、鼠标穿透和开机自启动</dd></dl>
+    <p>开启「鼠标穿透」后，单击系统托盘里的沙漏图标或再次运行 <b>Aeonglass.exe</b> 即可恢复鼠标操作。</p>
+    <p>选中「对话余量」并开启「流沙动画」后，当前对话压缩并上报新用量时，瓶身会翻转半圈。</p>
+    <p>缺少当前显示项的数据时，沙漏会进入桌宠模式。这时沙量不代表实际容量。</p>
     <p class="note">本页使用演示数据。点击页面下方的四个图标，可以试试不同的效果。</p>
   </template>
   <template id="updates">
