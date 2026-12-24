@@ -1,1 +1,1 @@
-0a9657a29e401f24f38c867840a99d7160aef79b8b78869e28ba93b03bdfef35  Aeonglass-v1.8.3-win-x64.zip
+b3a0ce1180cbe2d76fc49a4cb1f08f3a7765a894f624cabddb30c89c72075ad4  Aeonglass-v1.9.2-win-x64.zip

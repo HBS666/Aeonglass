@@ -2,17 +2,34 @@
 
 **时间就是`token`**
 
-在 Windows 桌面上查看 Codex 的 `周额度` 和 `对话余量`。首次启动默认显示 `周额度`。上半瓶表示剩余比例，下半瓶表示已用比例。
+在 Windows 桌面上查看 Codex 的 `周额度` 和 `对话余量`。切到 ChatGPT 对话，也能看到本机最近上报的 Codex 周额度。
 
-[体验交互主页](https://hbs666.github.io/Aeonglass/)　·　**[下载 Windows 便携版 v1.8.3](https://github.com/HBS666/Aeonglass/releases/download/v1.8.3/Aeonglass-v1.8.3-win-x64.zip)**　·　[备用下载](https://github.com/HBS666/Aeonglass/raw/refs/heads/main/Aeonglass-v1.8.3-win-x64.zip)　·　[版本说明](https://github.com/HBS666/Aeonglass/releases/tag/v1.8.3)
+[体验交互主页](https://hbs666.github.io/Aeonglass/)　·　**[下载 Windows 便携版 v1.9.2](https://github.com/HBS666/Aeonglass/releases/download/v1.9.2/Aeonglass-v1.9.2-win-x64.zip)**　·　[备用下载](https://github.com/HBS666/Aeonglass/raw/refs/heads/main/Aeonglass-v1.9.2-win-x64.zip)　·　[版本说明](https://github.com/HBS666/Aeonglass/releases/tag/v1.9.2)
 
 [![永世沙漏主页与交互演示](desktop.png)](https://hbs666.github.io/Aeonglass/)
 
+## v1.9.2 更新日志
+
+- **v1.9.2 · 宝珠与金环**　金托和外环会随旋转角度逐渐遮住珠面。宝珠高光保持在左上方，金环侧面的亮边平滑过渡。
+- **v1.9.1 · ChatGPT 模式**　在同一桌面客户端切到 ChatGPT 对话后，沙漏只显示仍有效的 `Codex 周额度`。悬停可看重置时间、倒计时和更新时间。ChatGPT 暂未提供当前对话的上下文余量。切回 Codex 后恢复原先的显示设置。
+- **v1.9.0 · 本次对话统计**　悬停查看累计用量、累计处理量和压缩次数。单击固定卡片，再点 `展开明细`，可查输入、输出、缓存输入、缓存命中率和对话时长。上下文压缩后继续累计。
+
+累计用量扣除缓存输入，累计处理量包含缓存输入。两者都以 Codex 本机记录为准，不能直接换算为费用或周额度。
+
+<details>
+<summary>查看对话统计和 ChatGPT 模式示例</summary>
+
+![本次对话统计，示例数据](statistics.png) ![ChatGPT 模式的 Codex 周额度，示例数据](chatgpt.png)
+
+</details>
+
 ## 第一次使用
 
-1. 下载 **Aeonglass-v1.8.3-win-x64.zip**，将整个压缩包解压到有写入权限的文件夹。
+1. 下载 **Aeonglass-v1.9.2-win-x64.zip**，将整个压缩包解压到有写入权限的文件夹。
 2. 双击 **Aeonglass.exe**。首次启动会显示使用引导，沙漏出现在主屏幕右下角。
-3. 在 Codex 桌面端打开本机对话。Codex 上报用量后，沙漏会显示对应的百分比。缺少所选数据时，沙漏会进入 `桌宠模式`，暂时隐藏百分比。
+3. 在 Codex 桌面端打开有用量记录的本机对话。默认同时显示 `周额度` 和 `对话余量`，上半瓶表示左侧读数的剩余比例，下半瓶表示已用比例。缺少所选数据时，沙漏会进入 `桌宠模式`，暂时隐藏百分比。
+
+从旧版升级时，先退出沙漏，再用新版 `Aeonglass.exe` 替换原程序。保留原来的 `settings.ini` 即可沿用个人设置。
 
 需要 Windows 10 或 11 x64 和 .NET Framework 4.8。无需管理员权限，也不用填写 `API 密钥`。
 
@@ -23,8 +40,8 @@
 | 操作 | 效果 |
 | --- | --- |
 | `悬停` | 查看用量详情和最近更新时间 |
-| `单击` | 固定详情卡片，再点一次收起 |
-| `双击` | 在 `对话余量` 和 `周额度` 之间切换 |
+| `单击` | 固定详情卡片，再点一次收起。固定后可展开 Codex 对话统计明细 |
+| `双击` | 在 Codex 对话中切换 `对话余量` 和 `周额度`。ChatGPT 模式固定显示可用的 Codex 周额度 |
 | `拖动` | 移动沙漏 |
 | `滚轮` | 在沙漏上滚动鼠标滚轮，切换四档大小 |
 | `右键` | 打开设置菜单 |

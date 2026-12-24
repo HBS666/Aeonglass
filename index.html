@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#031619">
-  <meta name="description" content="永世沙漏是免费的 Windows 桌面沙漏。用流沙显示 Codex 对话余量与账号周额度，也可作为桌宠使用。">
+  <meta name="description" content="永世沙漏是免费的 Windows 桌面沙漏。查看 Codex 对话余量、累计用量和周额度，切到 ChatGPT 也能查看 Codex 周额度。">
   <meta property="og:title" content="永世沙漏 · Aeonglass">
   <meta property="og:description" content="时间就是token。在桌面上，一眼看清 Codex 对话余量和周额度。">
   <meta property="og:image" content="https://hbs666.github.io/Aeonglass/desktop.png">
@@ -53,9 +53,9 @@
       </div>
       <div class="copy">
         <h1><img src="wordmark.png" alt="永世沙漏，时间就是token" width="532" height="246"></h1>
-        <p class="intro">看一眼流沙，就知道 Codex 周额度还剩多少。<br>双击桌面沙漏，切换到对话余量。</p>
+        <p class="intro">用流沙看 Codex 对话余量和周额度。<br>切到 ChatGPT，也能看 Codex 周额度。</p>
         <div class="actions">
-          <a class="cta primary" href="https://github.com/HBS666/Aeonglass/releases/download/v1.8.3/Aeonglass-v1.8.3-win-x64.zip">
+          <a class="cta primary" href="https://github.com/HBS666/Aeonglass/releases/download/v1.9.2/Aeonglass-v1.9.2-win-x64.zip">
             <svg viewBox="0 0 32 30" fill="currentColor" aria-hidden="true"><path d="M0 4Q0 1 3 1H14V14H0ZM17 1H28Q31 1 31 4V14H17ZM0 17H14V29H3Q0 29 0 26ZM17 17H31V26Q31 29 28 29H17Z"/></svg>
             下载 Windows 版
           </a>
@@ -64,7 +64,7 @@
             备用下载
           </button>
         </div>
-        <div class="specs"><span>v1.8.3</span><span>1.64 MB</span><span>Windows 10 / 11 x64</span><span>免安装</span></div>
+        <div class="specs"><span>v1.9.2</span><span>1.64 MB</span><span>Windows 10 / 11 x64</span><span>免安装</span></div>
       </div>
     </section>
     <section id="features" aria-label="功能介绍">
@@ -98,14 +98,22 @@
   <template id="guide">
     <h3>时间就是token</h3>
     <p>在 Windows 10 / 11 x64 上完整解压下载的 ZIP，双击 <b>Aeonglass.exe</b>。运行需要 .NET Framework 4.8，无需管理员权限。</p>
-    <p>在 Codex 桌面端打开有用量记录的本机对话。沙漏默认显示账号周额度，上半瓶是剩余比例，下半瓶是已用比例。</p>
-    <dl><dt>悬停</dt><dd>查看用量详情和更新时间</dd><dt>单击</dt><dd>固定或收起详情卡片</dd><dt>双击</dt><dd>切换对话余量和周额度</dd><dt>拖动 / 滚轮</dt><dd>移动沙漏 / 调整大小</dd><dt>右键</dt><dd>打开设置，调整金环转速、动画、置顶、鼠标穿透和开机自启动</dd></dl>
+    <p>在 Codex 桌面端打开有用量记录的本机对话。默认同时显示周额度和对话余量。上半瓶表示左侧读数的剩余比例，下半瓶表示已用比例。</p>
+    <dl><dt>悬停</dt><dd>查看用量详情和更新时间</dd><dt>单击</dt><dd>固定或收起卡片。固定后可展开本次 Codex 对话的统计明细</dd><dt>双击</dt><dd>在 Codex 对话中切换沙量对应的指标</dd><dt>拖动 / 滚轮</dt><dd>移动沙漏 / 调整大小</dd><dt>右键</dt><dd>打开设置菜单</dd></dl>
+    <p>在同一桌面客户端切到 ChatGPT 对话后，沙漏只显示本机最近上报且仍有效的 Codex 周额度。ChatGPT 暂未提供当前对话的上下文余量。切回 Codex 后，恢复原来的显示设置。</p>
+    <p>右键可调整金环转速、动画、置顶、鼠标穿透和开机自启动。</p>
     <p>开启「鼠标穿透」后，单击系统托盘里的沙漏图标或再次运行 <b>Aeonglass.exe</b> 即可恢复鼠标操作。</p>
     <p>选中「对话余量」并开启「流沙动画」后，当前对话压缩并上报新用量时，瓶身会翻转半圈。</p>
     <p>缺少当前显示项的数据时，沙漏会进入桌宠模式。这时沙量不代表实际容量。</p>
     <p class="note">本页使用演示数据。点击页面下方的四个图标，可以试试不同的效果。</p>
   </template>
   <template id="updates">
+    <h3>v1.9.2 · 宝珠与金环</h3>
+    <p>宝珠转到背面时，金托和外环逐渐遮住珠面。高光保持在左上方，金环侧面的亮边平滑过渡。</p>
+    <h3>v1.9.1 · ChatGPT 模式</h3>
+    <p>切到 ChatGPT 对话后，显示可用的 Codex 周额度。悬停可看重置时间、倒计时和最近更新时间。切回 Codex 后恢复原先的显示设置。</p>
+    <h3>v1.9.0 · 本次对话统计</h3>
+    <p>新增累计用量、累计处理量和上下文压缩次数。单击固定卡片，再点「展开明细」，查看输入、输出、缓存命中率和对话时长。上下文压缩后继续累计。</p>
     <h3>v1.8.3</h3><p>清理右上角金环外的碎屑，更新桌面图标。</p>
     <h3>v1.8.2</h3><p>清理左下角的碎屑，保留双环原有的缺口和金属反光。</p>
     <h3>v1.8.1</h3><p>更新「时间就是token」使用引导和「静候时光」桌宠提示。</p>
@@ -113,9 +121,9 @@
   </template>
   <template id="dist">
     <p>如果 GitHub Releases 下载较慢，可以直接从本站下载相同的 Windows 便携包。</p>
-    <a class="file" href="Aeonglass-v1.8.3-win-x64.zip" download>↓　Aeonglass-v1.8.3-win-x64.zip</a>
+    <a class="file" href="Aeonglass-v1.9.2-win-x64.zip" download>↓　Aeonglass-v1.9.2-win-x64.zip</a>
     <p class="note">此版本未进行数字签名。请核对文件来源及 SHA-256 校验值。</p>
-    <code>0a9657a29e401f24f38c867840a99d7160aef79b8b78869e28ba93b03bdfef35</code>
+    <code>b3a0ce1180cbe2d76fc49a4cb1f08f3a7765a894f624cabddb30c89c72075ad4</code>
   </template>
   <div id="notice" role="status" aria-live="polite"></div>
 <script>
@@ -140,7 +148,8 @@ const lowerWall='C296 297 343 305 346 349 C347 389 301 441 249 444 C195 449 168 
 const top=upperWall+' L232 299 L219 299Z';
 const bottom='M215 290 Q235 284 250 292 '+lowerWall;
 const bottle=new Path2D(upperWall+' '+lowerWall);
-const jewel=new Path2D('M224 49 C222 4 284 5 285 51 L280 66 Q279 78 251 75 Q224 73 224 49 Z');
+const mount=(-85.8+32)*D, jadeX=cos(mount), jadeY=sin(mount);
+const orbit=249.7, gemScale=244/orbit, collar=26.8;
 const canvas=document.getElementById('dial'), ctx=canvas.getContext('2d');
 const atlas=new Image();
 const linear=(x,y,u,v,colors)=>{
@@ -227,7 +236,9 @@ light(g,0,47,400,this.crown?'255,242,168':'255,205,109',.59);
 light(g+8,0,10,355,'255,250,205',.49);
 light(-g*.8,0,61,330,'85,221,194',.34);
 ctx.restore();
+ctx.save();ctx.globalAlpha*=min(1,abs(cs)*14);
 stroke(line,this.crown?'#f7d77bcc':'#ca9f50be',1.7);
+ctx.restore();
 }
 draw(p,near,t,glow,pulse){
 const large=this.crown;
@@ -240,14 +251,22 @@ const glint=(large?191:163)*sin(tilt+.45*src);
 const below=(sn>=0)===near;
 const depth=(large?11:9.5)*abs(sn), face=-(large?11:9.5)*sn*(cs<0?-1:1);
 ctx.save();ctx.translate(CX,CY);ctx.rotate(yaw);
+const gem=large&&!below,breath=.5+.5*cos(2*t);
+const power=min(1,.065+.06*breath+.87*glow+.20*pulse);
+if(gem){
+const halo=(35+power*22)*gemScale;
+light(orbit*gemScale*jadeX,orbit*gemScale*jadeY*cs,halo,halo,'104,255,226',.85*power*(1+.65*min(0,sn*jadeY)));
+if(!near)drawGem(sn,cs,yaw,breath,power);
+}
 if(depth>.4)this.edge((below?1:0)+(near===below?2:0),cs,depth,face,glint);
 if(abs(cs)>.012){
 ctx.save();ctx.translate(0,face);ctx.scale(1,cs);
+ctx.globalAlpha*=min(1,(abs(cs)-.012)*32);
 ctx.drawImage(this.face,0,below?543:0,1088,545,-272,below?-.5:-272,544,272.5);
 ctx.beginPath();ctx.rect(-272,below?0:-272,544,272);ctx.clip();ctx.clip(this.mask);
 ctx.rotate(spec);
 const r=large?207:174;
-ctx.globalAlpha=energy*(.24+.76*abs(sn));
+ctx.globalAlpha*=energy*(.24+.76*abs(sn));
 light(r,0,60,118,'255,231,130',.66);
 light(r-2,0,32,32,'255,252,218',.86);
 light(r-8,-2,8,56,'255,252,210',.94);
@@ -255,21 +274,54 @@ light(-r,0,42,97,'99,214,191',.55);
 light(-r,-38,28,24,'255,229,141',.55);
 ctx.restore();
 }
-if(large&&!below)drawGem(cs,t,glow,pulse);
+if(gem&&near)drawGem(sn,cs,yaw,breath,power);
 ctx.restore();
 }
 }
-function drawGem(cs,t,glow,pulse){
-const a=(-85.8+32)*D,x=cos(a),y=cs*sin(a);
-const breath=.5+.5*cos(2*t),power=min(1,.065+.06*breath+.87*glow+.2*pulse);
-ctx.save();
-ctx.translate(243*x,243*y);ctx.rotate(atan2(y,x)+Math.PI/2);
-const halo=34+power*26;
-light(0,10*power,halo,halo,'104,255,226',power);
-ctx.translate(-250,-45);ctx.clip(jewel);ctx.drawImage(atlas,0,0);
-light(254,43,28,24,'242,255,255',power*.84);
-light(254,43,10+9*power,10+9*power,'255,255,255',power*.68);
-light(254,43,8+3*breath,8+3*breath,'255,255,255',.71);
+function band(top,bottom,bow,baseBow){
+const p=new Path2D(),r=collar,k=.55228475;
+p.moveTo(-r,top);
+p.bezierCurveTo(-r,top+k*bow,-r*k,top+bow,0,top+bow);
+p.bezierCurveTo(r*k,top+bow,r,top+k*bow,r,top);
+p.lineTo(r,bottom);
+p.bezierCurveTo(r,bottom+k*baseBow,r*k,bottom+baseBow,0,bottom+baseBow);
+p.bezierCurveTo(-r*k,bottom+baseBow,-r,bottom+k*baseBow,-r,bottom);
+p.closePath();return p;
+}
+function oval(y,rx,ry,fill){
+ctx.beginPath();ctx.ellipse(0,y,rx,ry,0,0,TAU);ctx.fillStyle=fill;ctx.fill();
+}
+function drawGem(sn,cs,yaw,breath,power){
+const x=jadeX,y=cs*jadeY,z=sn*jadeY,reach=hypot(x,y),turn=atan2(y,x)+Math.PI/2;
+const mouth=(orbit-244)*reach,foot=(orbit-223)*reach,bow=collar*z;
+ctx.save();ctx.scale(gemScale,gemScale);ctx.translate(orbit*x,orbit*y);ctx.rotate(turn);
+const body=new Path2D(),tx=cs*collar/reach,ty=sn*x*z*collar/reach,nx=-sn*x*11/reach,ny=cs*z*11/reach;
+for(let i=0;i<48;i++){
+const a=i*TAU/48,dx=cos(a),dy=sin(a),u=tx*dx+ty*dy,v=nx*dx+ny*dy;
+const f=max(1e-9,hypot(u,v)),m=max(1e-9,hypot(collar*dx,bow*dy));
+if(foot*dy+f>mouth*dy+m)body.lineTo((u*tx+v*nx)/f,foot+(u*ty+v*ny)/f);
+else body.lineTo(collar*collar*dx/m,mouth+bow*bow*dy/m);
+}
+body.closePath();
+ctx.fillStyle=linear(-collar,0,collar,0,['#785326','#b68d40','#e1bd62','#cba14f','#986e2d','#785020','#b3893f']);
+ctx.fill(body);ctx.save();ctx.clip(body);
+const glint=19*sin(-45*D-yaw-turn);
+light(glint,12,11,41,'255,242,164',.6);
+light(-glint,mouth+bow,20,9,'105,235,199',.58);
+ctx.restore();
+if(z>0){oval(mouth,collar,bow,'#d7b359');oval(mouth,collar-2,bow-2*z,'#574126')}
+ctx.save();ctx.clip(band(-collar,mouth+reach,0,bow));
+ctx.rotate(-turn-yaw);
+const jade=ctx.createRadialGradient(-9.576,-13.608,0,0,0,25.704);
+for(const [k,c] of [[0,'#b8ffee'],[.36,'#77ecd1'],[.78,'#39c8ad'],[.95,'#21947f'],[1,'#7adebf']])jade.addColorStop(k,c);
+oval(0,25.2,25.2,jade);
+light(-10,-12,10,9,'255,255,255',.74);light(3,-14,7,5,'246,255,255',.69);
+light(10,8,12,12,'142,255,229',.75);light(0,-2,23,23,'247,255,255',.92*(.38+.62*power));
+const core=9+2*breath+5*power;
+light(0,-3,core,core,'255,255,255',1);light(-8,-11,5,4,'255,255,255',1);
+ctx.restore();
+ctx.fillStyle=linear(-collar,0,collar,0,['#ab7540','#ffdf8b','#f3d277','#a87938']);
+ctx.fill(band(mouth,mouth+1.6*reach,bow,bow));
 ctx.restore();
 }
 class Chamber {
